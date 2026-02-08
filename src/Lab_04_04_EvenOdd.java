@@ -8,6 +8,7 @@ public class Lab_04_04_EvenOdd {
              }
              else System.out.println("The number is even");
 
+
     }
 
 }
